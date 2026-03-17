@@ -1,15 +1,5 @@
 ### Hi, I am a [Software & Web Developer](https://akin.ayturan.com/) 
 
-I have rich experience in web site design, building and customization. Good at React (NextJs), Laravel and WordPress. Also knowledgeable about .NET Core and Codignighter. I used Plesk, WHM/Cpanel, CWP, Vespa Hosting Control Panel for all site setup processes and backup. Also, can do design control and layout with HTML5, CSS3 to all platforms.
+I design, build, and maintain scalable web applications. I specialize in React (Next.js) on the frontend and .NET Core (Entity Framework Core) and Laravel on the backend. I also have solid experience with WordPress and CodeIgniter. I have managed full deployment lifecycles using Plesk, WHM/cPanel, CWP, and VestaCP, including server setup, backups, and maintenance. Additionally, I handle responsive UI layouts using HTML5 and CSS3 across platforms.
 
 I love to talk with you about our unique.
-
-* * * * *
-
-![](https://github-readme-stats.vercel.app/api?include_all_commits=true&hide_title=true&username=akinayturan&count_private=true&show_icons=true&theme=graywhite) ![](https://github-readme-stats.vercel.app/api/top-langs/?username=akinayturan&layout=compact)
-
-
-* * * * *
-
-![Profile Views](https://komarev.com/ghpvc/?username=akinayturan)
-
